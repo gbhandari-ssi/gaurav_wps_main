@@ -1,0 +1,4 @@
+*.pyc
+*.mp4
+*.jpg
+/app/core/__pycache__/config.cpython-310.pyc.131512302111744
